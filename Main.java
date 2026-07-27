@@ -3,7 +3,7 @@ public class Main {
 
         System.out.println("Pozdrav iz main grane!");
         System.out.println("Pozdrav iz feature grane");
-        System.out.println("Hello!");
+        System.out.println("Hello, it's me!");
         System.out.println("Tekst");
 
     }
